@@ -84,6 +84,7 @@
 
 - 空间站“外观”模式使用 [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view/blob/main/public/models/README.md) 的 T 字构型 GLB 模型（MIT License）：`assets/models/tiangong-full-raw.glb`（由原 Draco 压缩版解压为普通 glTF 2.0）。
 - 模型含天和核心舱、问天实验舱、梦天实验舱、前向神舟、后向天舟、三舱共 6 套太阳翼，以及 CMM / EMM 机械臂。
+- 旧对话曾引用的 [Space Radar](https://models.spaceradar.ai/tiangong/) `tiangong.glb`（MIT License）经核对是简化版完整 T 站，并非单独的“天和核心舱”；本项目没有把它当作核心舱使用，而是基于 gods-eye-view 全站模型，按官方参考图校正天和节点球、短颈、工作舱、资源舱前缘四球与太阳翼。
 - 神舟飞船与天舟货运飞船“外观”模式分别使用 [Space Radar Models](https://models.spaceradar.ai/) 的 `shenzhou.glb`、`tianzhou.glb`（MIT License），通过 MeshoptDecoder 在页面内解码，并按 9.3 / 10.6 单位高度归一化。
 - 默认“合拢”状态显示完整外观 GLB。空间站：合拢、半开、全开与结构分解始终共用同一套 GLB 外部模型，仅把三舱承压壳体的前后半壳拆为不透明 / 亚克力副本，并在壳内叠加程序化内部设备；太阳翼、散热器、机械臂保持原样；停靠神舟 / 天舟的船体同样参与半开 / 全开，对接口保持统一材质。神舟 / 天舟的打开状态同样使用这套 GLB 船体与内部叠加层，不再替换成程序化外壳。
 - 火箭整流罩内置载荷：CZ-2F 使用空间站 GLB 中的前向神舟、CZ-7 使用后向天舟、CZ-5B 使用天和核心舱（加球形转接口）、CZ-10 使用 `mengzhou.js` 的揽月着陆器组合体；发射状态会收拢太阳翼、收起或隐藏着陆腿，并缩放到整流罩内部。相关实现见 `src/exhibits/payloads.js`。
@@ -96,7 +97,7 @@
 | --- | --- | --- | --- |
 | `tiangong-full-raw.glb` | gods-eye-view（Blender 建模，T 字完整构型） | MIT | **空间站外观** |
 | `shenzhou.glb` | Space Radar Models | MIT | **神舟飞船外观** |
-| `tiangong.glb` | Space Radar Models（天和核心舱） | MIT | 备用 |
+| `tiangong.glb` | Space Radar Models（完整 T 站简化模型，非单舱） | MIT | 备用 |
 | `wentian.glb` / `mengtian.glb` | Space Radar Models | MIT | 备用 |
 | `tianzhou.glb` | Space Radar Models | MIT | **天舟飞船外观** |
 | `shenzhou-orbital.glb` | Space Radar Models | MIT | 备用 |
