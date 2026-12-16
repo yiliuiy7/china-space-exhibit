@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>白色摄影棚效果图 · 中国载人航天内部结构展馆</title>
+<style>
+:root{--ink:#14222d;--muted:#65727b;--line:#d7d4cd;--paper:#f3f2ee;--card:#fbfaf8;--accent:#b06f31}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"Songti SC","Noto Serif SC",Georgia,serif;line-height:1.6}
+a{color:inherit}
+.top{padding:56px clamp(20px,5vw,72px) 36px;border-bottom:1px solid var(--line);background:linear-gradient(180deg,#faf9f6,#f2f1ed)}
+.eyebrow{font:600 12px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:.22em;color:var(--accent);text-transform:uppercase}
+h1{margin:12px 0 8px;font-size:clamp(30px,4.4vw,56px);font-weight:600;letter-spacing:.02em}
+.lead{max-width:880px;margin:0;color:#45535d;font-size:clamp(15px,1.4vw,18px)}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.actions a{font:600 13px/1 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;text-decoration:none;padding:10px 14px;border:1px solid var(--line);background:#fff;border-radius:2px}
+.actions a.primary{background:var(--ink);color:#fff;border-color:var(--ink)}
+.nav{position:sticky;top:0;z-index:5;display:flex;gap:18px;overflow:auto;padding:12px clamp(20px,5vw,72px);background:rgba(243,242,238,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);white-space:nowrap;font:600 12px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+.nav a{text-decoration:none;color:#4d5a63}
+main{padding:12px clamp(20px,5vw,72px) 64px}
+section{padding:38px 0 14px;border-bottom:1px solid var(--line)}
+.section-head{display:flex;gap:16px;align-items:baseline;margin-bottom:18px}
+.code{font:600 12px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--accent);letter-spacing:.14em}
+.section-head h2{margin:0;font-size:clamp(24px,2.6vw,36px);font-weight:600}
+.section-head p{margin:2px 0 0;font:500 11px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;letter-spacing:.14em;color:var(--muted)}
+.model{margin:0 0 28px}
+.model>header{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:10px}
+.model h3{margin:0;font-size:20px;font-weight:600}
+.model header p{margin:2px 0 0;font:500 12px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:var(--muted)}
+.count{font:600 11px/1.4 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif;color:#89939a;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(310px,100%),1fr));gap:16px}
+figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:3px;overflow:hidden;display:flex;flex-direction:column}
+figure a{display:block;background:#e7e6e2}
+figure img{display:block;width:100%;height:auto;aspect-ratio:4/3;object-fit:cover;transition:transform .35s ease}
+figure a:hover img{transform:scale(1.02)}
+figcaption{display:flex;flex-direction:column;gap:2px;padding:12px 14px 14px;font:500 13px/1.5 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+figcaption b{font-weight:600}
+figcaption span{color:var(--muted);font-size:12px}
+.note{padding:20px 0 24px;color:#505d66;font-size:13px}
+.note p{margin:6px 0}
+footer{padding:28px clamp(20px,5vw,72px) 54px;border-top:1px solid var(--line);color:var(--muted);font:500 12px/1.7 -apple-system,BlinkMacSystemFont,"PingFang SC",sans-serif}
+@media(max-width:620px){.top{padding-top:36px}.model>header{align-items:flex-start}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="eyebrow">WHITE STUDIO · PBR RENDERS</div>
+  <h1>白色摄影棚效果图</h1>
+  <p class="lead">中国载人航天内部结构展馆的第 1 层材质升级：白色旋转棚、柔光箱环境、接触阴影与 clearcoat / 金属度分层材质。所有图片来自同一套可交互 Three.js 模型的 2400×1800 纯净出图模式，不是官方 CAD 或宣传照。</p>
+  <div class="actions"><a class="primary" href="../index.html">打开可交互展馆</a><a href="https://github.com/yiliuiy7/china-space-exhibit">查看说明文档</a></div>
+</header>
+<nav class="nav"><a href="#rockets">01 长征系列运载火箭</a><a href="#shenzhou">02 神舟载人飞船</a><a href="#tianzhou">03 天舟货运飞船</a><a href="#station">04 中国空间站</a><a href="#csst">05 巡天光学舱</a><a href="#mengzhou">06 梦舟 · 揽月</a><a href="#rover">07 月球车</a></nav>
+<main>
+<section id="rockets">
+  <div class="section-head"><span class="code">01</span><div><h2>长征系列运载火箭</h2><p>LONG MARCH LAUNCH VEHICLES</p></div></div>
+  <article class="model">
+  <header><div><h3>长征二号F</h3><p>载人 · 神舟载人飞船</p></div><span class="count">5 张</span></header>
+  <div class="grid"><figure>
+  <a href="01-rockets/cz2f-closed.png" target="_blank" rel="noopener"><img src="01-rockets/cz2f-closed.png" alt="长征二号F 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz2f-half.png" target="_blank" rel="noopener"><img src="01-rockets/cz2f-half.png" alt="长征二号F 半开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开</b><span>背部白色外壳 + 前部亚克力面罩</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz2f-full.png" target="_blank" rel="noopener"><img src="01-rockets/cz2f-full.png" alt="长征二号F 全开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开</b><span>通体亚克力透明，内部结构全见</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz2f-explode.png" target="_blank" rel="noopener"><img src="01-rockets/cz2f-explode.png" alt="长征二号F 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz2f-separation.png" target="_blank" rel="noopener"><img src="01-rockets/cz2f-separation.png" alt="长征二号F 分离过程" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>分离过程</b><span>火箭分离序列的终态示意</span></figcaption>
+</figure></div>
+</article>
+<article class="model">
+  <header><div><h3>长征七号</h3><p>货运 · 天舟货运飞船</p></div><span class="count">5 张</span></header>
+  <div class="grid"><figure>
+  <a href="01-rockets/cz7-closed.png" target="_blank" rel="noopener"><img src="01-rockets/cz7-closed.png" alt="长征七号 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz7-half.png" target="_blank" rel="noopener"><img src="01-rockets/cz7-half.png" alt="长征七号 半开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开</b><span>背部白色外壳 + 前部亚克力面罩</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz7-full.png" target="_blank" rel="noopener"><img src="01-rockets/cz7-full.png" alt="长征七号 全开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开</b><span>通体亚克力透明，内部结构全见</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz7-explode.png" target="_blank" rel="noopener"><img src="01-rockets/cz7-explode.png" alt="长征七号 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz7-separation.png" target="_blank" rel="noopener"><img src="01-rockets/cz7-separation.png" alt="长征七号 分离过程" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>分离过程</b><span>火箭分离序列的终态示意</span></figcaption>
+</figure></div>
+</article>
+<article class="model">
+  <header><div><h3>长征五号B</h3><p>空间站舱段 · 天和核心舱</p></div><span class="count">5 张</span></header>
+  <div class="grid"><figure>
+  <a href="01-rockets/cz5b-closed.png" target="_blank" rel="noopener"><img src="01-rockets/cz5b-closed.png" alt="长征五号B 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz5b-half.png" target="_blank" rel="noopener"><img src="01-rockets/cz5b-half.png" alt="长征五号B 半开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开</b><span>背部白色外壳 + 前部亚克力面罩</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz5b-full.png" target="_blank" rel="noopener"><img src="01-rockets/cz5b-full.png" alt="长征五号B 全开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开</b><span>通体亚克力透明，内部结构全见</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz5b-explode.png" target="_blank" rel="noopener"><img src="01-rockets/cz5b-explode.png" alt="长征五号B 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz5b-separation.png" target="_blank" rel="noopener"><img src="01-rockets/cz5b-separation.png" alt="长征五号B 分离过程" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>分离过程</b><span>火箭分离序列的终态示意</span></figcaption>
+</figure></div>
+</article>
+<article class="model">
+  <header><div><h3>长征十号</h3><p>载人登月 · 揽月着陆器组合体</p></div><span class="count">5 张</span></header>
+  <div class="grid"><figure>
+  <a href="01-rockets/cz10-closed.png" target="_blank" rel="noopener"><img src="01-rockets/cz10-closed.png" alt="长征十号 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz10-half.png" target="_blank" rel="noopener"><img src="01-rockets/cz10-half.png" alt="长征十号 半开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开</b><span>背部白色外壳 + 前部亚克力面罩</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz10-full.png" target="_blank" rel="noopener"><img src="01-rockets/cz10-full.png" alt="长征十号 全开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开</b><span>通体亚克力透明，内部结构全见</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz10-explode.png" target="_blank" rel="noopener"><img src="01-rockets/cz10-explode.png" alt="长征十号 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure>
+<figure>
+  <a href="01-rockets/cz10-separation.png" target="_blank" rel="noopener"><img src="01-rockets/cz10-separation.png" alt="长征十号 分离过程" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>分离过程</b><span>火箭分离序列的终态示意</span></figcaption>
+</figure></div>
+</article>
+</section>
+<section id="shenzhou">
+  <div class="section-head"><span class="code">02</span><div><h2>神舟载人飞船</h2><p>SHENZHOU CREWED SPACECRAFT</p></div></div>
+  <article class="model">
+  <header><div><h3>神舟载人飞船</h3><p>轨道舱 · 返回舱 · 推进舱</p></div><span class="count">4 张</span></header>
+  <div class="grid"><figure>
+  <a href="02-shenzhou/shenzhou-closed.png" target="_blank" rel="noopener"><img src="02-shenzhou/shenzhou-closed.png" alt="神舟载人飞船 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="02-shenzhou/shenzhou-half.png" target="_blank" rel="noopener"><img src="02-shenzhou/shenzhou-half.png" alt="神舟载人飞船 半开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开</b><span>背部白色外壳 + 前部亚克力面罩</span></figcaption>
+</figure>
+<figure>
+  <a href="02-shenzhou/shenzhou-full.png" target="_blank" rel="noopener"><img src="02-shenzhou/shenzhou-full.png" alt="神舟载人飞船 全开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开</b><span>通体亚克力透明，内部结构全见</span></figcaption>
+</figure>
+<figure>
+  <a href="02-shenzhou/shenzhou-explode.png" target="_blank" rel="noopener"><img src="02-shenzhou/shenzhou-explode.png" alt="神舟载人飞船 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure></div>
+</article>
+</section>
+<section id="tianzhou">
+  <div class="section-head"><span class="code">03</span><div><h2>天舟货运飞船</h2><p>TIANZHOU CARGO SPACECRAFT</p></div></div>
+  <article class="model">
+  <header><div><h3>天舟货运飞船</h3><p>货物舱 · 推进舱</p></div><span class="count">4 张</span></header>
+  <div class="grid"><figure>
+  <a href="03-tianzhou/tianzhou-closed.png" target="_blank" rel="noopener"><img src="03-tianzhou/tianzhou-closed.png" alt="天舟货运飞船 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="03-tianzhou/tianzhou-half.png" target="_blank" rel="noopener"><img src="03-tianzhou/tianzhou-half.png" alt="天舟货运飞船 半开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开</b><span>背部白色外壳 + 前部亚克力面罩</span></figcaption>
+</figure>
+<figure>
+  <a href="03-tianzhou/tianzhou-full.png" target="_blank" rel="noopener"><img src="03-tianzhou/tianzhou-full.png" alt="天舟货运飞船 全开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开</b><span>通体亚克力透明，内部结构全见</span></figcaption>
+</figure>
+<figure>
+  <a href="03-tianzhou/tianzhou-explode.png" target="_blank" rel="noopener"><img src="03-tianzhou/tianzhou-explode.png" alt="天舟货运飞船 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure></div>
+</article>
+</section>
+<section id="station">
+  <div class="section-head"><span class="code">04</span><div><h2>中国空间站</h2><p>TIANGONG SPACE STATION</p></div></div>
+  <article class="model">
+  <header><div><h3>中国空间站</h3><p>天和 · 问天 · 梦天 T 字构型</p></div><span class="count">4 张</span></header>
+  <div class="grid"><figure>
+  <a href="04-station/station-closed.png" target="_blank" rel="noopener"><img src="04-station/station-closed.png" alt="中国空间站 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="04-station/station-half.png" target="_blank" rel="noopener"><img src="04-station/station-half.png" alt="中国空间站 半开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开</b><span>背部白色外壳 + 前部亚克力面罩</span></figcaption>
+</figure>
+<figure>
+  <a href="04-station/station-full.png" target="_blank" rel="noopener"><img src="04-station/station-full.png" alt="中国空间站 全开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开</b><span>通体亚克力透明，内部结构全见</span></figcaption>
+</figure>
+<figure>
+  <a href="04-station/station-explode.png" target="_blank" rel="noopener"><img src="04-station/station-explode.png" alt="中国空间站 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure></div>
+</article>
+</section>
+<section id="csst">
+  <div class="section-head"><span class="code">05</span><div><h2>巡天光学舱</h2><p>XUNTIAN SPACE TELESCOPE</p></div></div>
+  <article class="model">
+  <header><div><h3>巡天光学舱（CSST）</h3><p>2 m 口径 · 28 m 焦距 · 五终端</p></div><span class="count">4 张</span></header>
+  <div class="grid"><figure>
+  <a href="05-csst/csst-closed.png" target="_blank" rel="noopener"><img src="05-csst/csst-closed.png" alt="巡天光学舱（CSST） 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="05-csst/csst-half.png" target="_blank" rel="noopener"><img src="05-csst/csst-half.png" alt="巡天光学舱（CSST） 半开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开</b><span>背部白色外壳 + 前部亚克力面罩</span></figcaption>
+</figure>
+<figure>
+  <a href="05-csst/csst-full.png" target="_blank" rel="noopener"><img src="05-csst/csst-full.png" alt="巡天光学舱（CSST） 全开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开</b><span>通体亚克力透明，内部结构全见</span></figcaption>
+</figure>
+<figure>
+  <a href="05-csst/csst-explode.png" target="_blank" rel="noopener"><img src="05-csst/csst-explode.png" alt="巡天光学舱（CSST） 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure></div>
+</article>
+</section>
+<section id="mengzhou">
+  <div class="section-head"><span class="code">06</span><div><h2>梦舟 · 揽月</h2><p>MENGZHOU CREWED SPACECRAFT · LANYUE LANDER</p></div></div>
+  <article class="model">
+  <header><div><h3>梦舟载人飞船 · 揽月月面着陆器</h3><p>合拢外观 / 半开 / 全开 / 结构分解</p></div><span class="count">4 张</span></header>
+  <div class="grid"><figure>
+  <a href="06-mengzhou/mengzhou-closed.png" target="_blank" rel="noopener"><img src="06-mengzhou/mengzhou-closed.png" alt="梦舟载人飞船 · 揽月月面着陆器 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="06-mengzhou/mengzhou-half.png" target="_blank" rel="noopener"><img src="06-mengzhou/mengzhou-half.png" alt="梦舟载人飞船 · 揽月月面着陆器 半开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开</b><span>背部白色外壳 + 前部亚克力面罩</span></figcaption>
+</figure>
+<figure>
+  <a href="06-mengzhou/mengzhou-full.png" target="_blank" rel="noopener"><img src="06-mengzhou/mengzhou-full.png" alt="梦舟载人飞船 · 揽月月面着陆器 全开" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开</b><span>通体亚克力透明，内部结构全见</span></figcaption>
+</figure>
+<figure>
+  <a href="06-mengzhou/mengzhou-explode.png" target="_blank" rel="noopener"><img src="06-mengzhou/mengzhou-explode.png" alt="梦舟载人飞船 · 揽月月面着陆器 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure></div>
+</article>
+</section>
+<section id="rover">
+  <div class="section-head"><span class="code">07</span><div><h2>月球车</h2><p>YUTU-2 &amp; CREWED LUNAR ROVER</p></div></div>
+  <article class="model">
+  <header><div><h3>玉兔二号 · 载人月球车“探索”</h3><p>半开、全开为车体剖切表示</p></div><span class="count">4 张</span></header>
+  <div class="grid"><figure>
+  <a href="07-rover/rover-closed.png" target="_blank" rel="noopener"><img src="07-rover/rover-closed.png" alt="玉兔二号 · 载人月球车“探索” 合拢外观" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>合拢外观</b><span>完整外形，白色摄影棚环境</span></figcaption>
+</figure>
+<figure>
+  <a href="07-rover/rover-half.png" target="_blank" rel="noopener"><img src="07-rover/rover-half.png" alt="玉兔二号 · 载人月球车“探索” 半开（剖切）" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>半开（剖切）</b><span>载人月球车不设封闭外壳，沿用中缝剖切</span></figcaption>
+</figure>
+<figure>
+  <a href="07-rover/rover-full.png" target="_blank" rel="noopener"><img src="07-rover/rover-full.png" alt="玉兔二号 · 载人月球车“探索” 全开（剖切）" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>全开（剖切）</b><span>载人月球车不设封闭外壳，沿用中缝剖切</span></figcaption>
+</figure>
+<figure>
+  <a href="07-rover/rover-explode.png" target="_blank" rel="noopener"><img src="07-rover/rover-explode.png" alt="玉兔二号 · 载人月球车“探索” 结构分解" width="2400" height="1800" loading="lazy"></a>
+  <figcaption><b>结构分解</b><span>沿装配方向拉开外壳、级段与内部设备</span></figcaption>
+</figure></div>
+</article>
+</section>
+<div class="note">
+  <p><b>共 44 张效果图。</b>火箭四型均有“分离过程（终态）”；载人月球车没有封闭外壳，半开 / 全开沿用中缝剖切表示。</p>
+  <p>半开：保留背部一半白色外壳，前置透明亚克力面罩；全开：前后外壳均为透明亚克力。神舟、天舟的“结构分解”切回可拆解舱段模型，空间站则继续使用官方 T 字构型 GLB 并拉开舱段。</p>
+  <p>重新生成：在项目目录运行 <code>npm run build</code> 后执行 <code>node scripts/render.mjs</code>，再运行 <code>node scripts/gallery.mjs</code> 更新本页。</p>
+</div>
+</main>
+<footer>中国载人航天 · 内部结构展馆｜白色摄影棚效果图（屏幕渲染，结构示意）｜与任何航天机构无隶属或合作关系；名称与标识归其权利方所有。</footer>
+</body>
+</html>

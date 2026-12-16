@@ -57,7 +57,7 @@
 - 交互模式：底部“白色摄影棚”按钮可随时开关；状态、变体、开合程度、结构分解和分离状态都会保留。
 - 无界面出图：`中国航天-内部结构展馆.html?studio=1&clean=1`。
 - 批量渲染：`node scripts/render.mjs`，使用 2400×1800 的视口输出到 `renders/`，覆盖所有 7 个展品（火箭 4 个构型）的合拢、半开、全开、结构分解；四型火箭另有分离终态。共 44 张。
-- 效果图索引：[renders/index.html](renders/index.html)（可点击放大查看）。
+- 效果图索引：[renders/index.html](renders/index.html)（可点击放大查看）；在线版：<https://yiliuiy7.github.io/china-space-exhibit/renders/>。
 - 说明：效果图是同一套可交互 WebGL 模型的软件渲染截图，是结构示意，不是官方 CAD 或宣传照；载人月球车在开合状态中沿用原来的中缝剖切方式。
 
 ## 内部构造的依据与边界
