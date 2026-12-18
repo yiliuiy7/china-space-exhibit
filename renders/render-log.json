@@ -4,6 +4,24 @@
   "targets": [
     {
       "id": "rockets",
+      "variant": "cz2f",
+      "name": "cz2f",
+      "label": "长征二号F",
+      "group": "01-rockets",
+      "explodeScale": 1.22,
+      "sep": true
+    },
+    {
+      "id": "rockets",
+      "variant": "cz7",
+      "name": "cz7",
+      "label": "长征七号",
+      "group": "01-rockets",
+      "explodeScale": 1.22,
+      "sep": true
+    },
+    {
+      "id": "rockets",
       "variant": "cz5b",
       "name": "cz5b",
       "label": "长征五号B",
@@ -12,13 +30,57 @@
       "sep": true
     },
     {
+      "id": "rockets",
+      "variant": "cz10",
+      "name": "cz10",
+      "label": "长征十号",
+      "group": "01-rockets",
+      "explodeScale": 1.22,
+      "sep": true
+    },
+    {
+      "id": "shenzhou",
+      "name": "shenzhou",
+      "label": "神舟载人飞船",
+      "group": "02-shenzhou",
+      "explodeScale": 1.14
+    },
+    {
+      "id": "tianzhou",
+      "name": "tianzhou",
+      "label": "天舟货运飞船",
+      "group": "03-tianzhou",
+      "explodeScale": 1.14
+    },
+    {
       "id": "station",
       "name": "station",
       "label": "中国空间站",
       "group": "04-station",
       "explodeScale": 1.14
+    },
+    {
+      "id": "csst",
+      "name": "csst",
+      "label": "巡天光学舱",
+      "group": "05-csst",
+      "explodeScale": 1.12
+    },
+    {
+      "id": "mengzhou",
+      "name": "mengzhou",
+      "label": "梦舟·揽月",
+      "group": "06-mengzhou",
+      "explodeScale": 1.12
+    },
+    {
+      "id": "rover",
+      "name": "rover",
+      "label": "月球车",
+      "group": "07-rover",
+      "explodeScale": 1.12
     }
   ],
   "errors": [],
-  "time": "2026-12-16T05:59:25.737Z"
+  "time": "2026-12-18T08:26:52.311Z"
 }

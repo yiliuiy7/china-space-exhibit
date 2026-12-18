@@ -31,7 +31,7 @@
 > 长征系列默认展示长征二号F，可在展区右上角切换长二F、长七、长五B、长十；切换后部件清单、参数、整流罩内的有效载荷与内部模型同步变化。
 
 - **空间站外观校正**：对照载人航天工程办公室发布的 T 字构型图与天和核心舱图，资源舱前部外周布置 4 个白色球形贮箱；节点球与短颈收窄到约 2.8 m，短颈与工作舱之间加金色环和锥形过渡；资源舱与问天、梦天舱体主体改为白色热控蒙皮；太阳翼统一为橙色边框 + 深色电池阵。节点球、三舱 T 字构型、各舱对接关系与舱外太阳翼保持原布局。
-- **空间站、神舟、天舟**：外形采用 gods-eye-view 项目的 T 字构型 GLB（MIT License），其天和、问天、梦天、前向神舟、后向天舟与太阳翼均在同一份模型中。空间站外部模型在所有开合状态固定为这份 GLB；神舟、天舟的独立展品直接从该 GLB 中提取前向/后向飞船，因而与空间站中的形态完全一致。内部设备由程序化模型按空间范围提取后叠加，只在外壳半开、全开或结构分解时显示。
+- **空间站、神舟、天舟**：外形采用 fanhua 的 `tiangong-space-station` 高细节模型（MIT License；`tiangong-3plus3.glb`），其天和、问天、梦天、前向神舟、后向天舟与太阳翼均在同一份 3+3 构型模型中。空间站外部模型在所有开合状态固定为这份 GLB；神舟、天舟的独立展品直接从该 GLB 中提取前向/后向飞船，因而与空间站中的形态完全一致。内部设备由程序化模型按空间范围提取后叠加，只在外壳半开、全开或结构分解时显示。
 
 ## 交互方式
 
@@ -62,7 +62,7 @@
 - 交互模式：底部“白色摄影棚”按钮可随时开关；状态、变体、开合程度、结构分解和分离状态都会保留。
 - 无界面出图：`中国航天-内部结构展馆.html?studio=1&clean=1`。
 - 批量渲染：`node scripts/render.mjs`，使用 2400×1800 的视口输出到 `renders/`，覆盖所有 7 个展品（火箭 4 个构型）的合拢、半开、全开、结构分解；四型火箭另有分离终态。共 44 张。
-- 效果图索引：[renders/index.html](renders/index.html)（可点击放大查看）；在线版：<https://yiliuiy7.github.io/china-space-exhibit/renders/>。
+- 效果图索引：[renders/index.html](renders/index.html)（可点击放大查看）；在线版：<https://yiliuiy7.github.io/china-space-exhibit/renders/>。共 44 张展品图与 1 张二维码海报。
 - 说明：效果图是同一套可交互 WebGL 模型的软件渲染截图，是结构示意，不是官方 CAD 或宣传照；载人月球车在开合状态中沿用原来的中缝剖切方式。
 
 ## 内部构造的依据与边界
@@ -82,26 +82,27 @@
 
 ### 外部三维模型（空间站 / 神舟 / 火箭内置载荷）
 
-- 空间站“外观”模式使用 [gods-eye-view](https://github.com/bilawalsidhu/gods-eye-view/blob/main/public/models/README.md) 的 T 字构型 GLB 模型（MIT License）：`assets/models/tiangong-full-raw.glb`（由原 Draco 压缩版解压为普通 glTF 2.0）。
+- 空间站、神舟、天舟的“外观”模式统一使用 **fanhua / tiangong-space-station** 的 3+3 构型模型（[GitHub: fanhuayishiy/ai-demo](https://github.com/fanhuayishiy/ai-demo)，MIT License；子目录 `tiangong-space-station`）：`assets/models/fanhua/tiangong-3plus3.glb`（glTF 2.0，约 6.6 MB，33 个部件组）。
 - 模型含天和核心舱、问天实验舱、梦天实验舱、前向神舟、后向天舟、三舱共 6 套太阳翼，以及 CMM / EMM 机械臂。
-- 旧对话曾引用的 [Space Radar](https://models.spaceradar.ai/tiangong/) `tiangong.glb`（MIT License）经核对是简化版完整 T 站，并非单独的“天和核心舱”；本项目没有把它当作核心舱使用，而是基于 gods-eye-view 全站模型，按官方参考图校正天和节点球、短颈、工作舱、资源舱前缘四球与太阳翼。
-- 神舟飞船与天舟货运飞船“外观”模式分别使用 [Space Radar Models](https://models.spaceradar.ai/) 的 `shenzhou.glb`、`tianzhou.glb`（MIT License），通过 MeshoptDecoder 在页面内解码，并按 9.3 / 10.6 单位高度归一化。
+- 旧对话曾引用的 [Space Radar](https://models.spaceradar.ai/tiangong/) `tiangong.glb`（MIT License）经核对是简化版完整 T 站，并非单独的“天和核心舱”；本项目没有把它当作核心舱使用。该模型的站体、神舟、天舟仅保留在 `assets/models/` 作参考，当前展品不加载。
+- 神舟飞船与天舟货运飞船的外形直接从 fanhua 站体 GLB 的 `shenzhou-fwd` / `shenzhou-nadir` / `tianzhou` 船体组提取，分别按约 9.3 / 10.6 单位高度归一化；模型内含神舟轨道舱、返回舱、推进舱、对接机构与太阳翼，以及天舟货物舱、推进舱与太阳翼。
 - 默认“合拢”状态显示完整外观 GLB。空间站：合拢、半开、全开与结构分解始终共用同一套 GLB 外部模型，仅把三舱承压壳体的前后半壳拆为不透明 / 亚克力副本，并在壳内叠加程序化内部设备；太阳翼、散热器、机械臂保持原样；停靠神舟 / 天舟的船体同样参与半开 / 全开，对接口保持统一材质。神舟 / 天舟的打开状态同样使用这套 GLB 船体与内部叠加层，不再替换成程序化外壳。
-- 火箭整流罩内置载荷：CZ-2F 使用空间站 GLB 中的前向神舟、CZ-7 使用后向天舟、CZ-5B 使用天和核心舱（加球形转接口）、CZ-10 使用 `mengzhou.js` 的揽月着陆器组合体；发射状态会收拢太阳翼、收起或隐藏着陆腿，并缩放到整流罩内部。相关实现见 `src/exhibits/payloads.js`。
+- 火箭整流罩内置载荷：CZ-2F 使用同一 GLB 的前向神舟、CZ-7 使用后向天舟、CZ-5B 使用同一 GLB 的天和核心舱（节点球、短颈、四球与太阳翼），CZ-10 使用 `mengzhou.js` 的揽月着陆器组合体；发射状态会收拢太阳翼、收起或隐藏着陆腿，并缩放到整流罩内部。相关实现见 `src/exhibits/payloads.js`。
 
 ### 外部模型资产清单
 
-已下载并归档到 `assets/models/` 的模型（均来自旧对话“空间站交互程序开发”的 Space Radar 模型或 MIT 开源项目）：
+已下载并归档到 `assets/models/` 的模型（当前站/船/核心舱来自 MIT 开源项目）：
 
 | 文件 | 来源 | 许可 | 当前用途 |
 | --- | --- | --- | --- |
-| `tiangong-full-raw.glb` | gods-eye-view（Blender 建模，T 字完整构型） | MIT | **空间站外观** |
-| `shenzhou.glb` | Space Radar Models | MIT | **神舟飞船外观** |
-| `tiangong.glb` | Space Radar Models（完整 T 站简化模型，非单舱） | MIT | 备用 |
-| `wentian.glb` / `mengtian.glb` | Space Radar Models | MIT | 备用 |
-| `tianzhou.glb` | Space Radar Models | MIT | **天舟飞船外观** |
+| `fanhua/tiangong-3plus3.glb` | [fanhua / tiangong-space-station](https://github.com/fanhuayishiy/ai-demo)（3+3 高细节构型，33 个部件组） | MIT | **空间站、神舟、天舟及火箭内置载荷外观** |
+| `tiangong-full-raw.glb` | gods-eye-view（旧版 T 字构型） | MIT | 备用参考 |
+| `shenzhou.glb` / `tianzhou.glb` | Space Radar Models | MIT | 备用参考 |
+| `tiangong.glb` / `wentian.glb` / `mengtian.glb` | Space Radar Models（完整 T 站简化模型） | MIT | 备用参考 |
 | `shenzhou-orbital.glb` | Space Radar Models | MIT | 备用 |
 | `yutu.glb` / `change-4.glb` / `change-5.glb` | Space Radar Models | MIT | 备用（后续可替换玉兔/嫦娥） |
+
+旧对话中的 `space-station` 项目曾将 Space Radar 的完整 T 站模型误当作天和核心舱使用；本展馆当前以 fanhua 模型统一站体与飞船外形，不采用该错误映射。
 
 未找到可直接匿名下载、许可清晰的完整长征二号F/七号/五号B/十号、巡天光学舱、梦舟或揽月 GLB 模型；这些展品仍以程序化模型为基础，并以官方公开资料校正。
 
