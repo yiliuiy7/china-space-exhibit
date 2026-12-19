@@ -1,15 +1,7 @@
 {
   "width": 2400,
   "height": 1800,
-  "targets": [
-    {
-      "id": "mengzhou",
-      "name": "mengzhou",
-      "label": "梦舟·揽月",
-      "group": "06-mengzhou",
-      "explodeScale": 1.12
-    }
-  ],
+  "targets": [],
   "errors": [],
-  "time": "2026-12-19T04:52:00.398Z"
+  "time": "2026-12-19T16:24:41.802Z"
 }
