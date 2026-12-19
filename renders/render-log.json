@@ -1,7 +1,44 @@
 {
   "width": 2400,
   "height": 1800,
-  "targets": [],
+  "targets": [
+    {
+      "id": "rockets",
+      "variant": "cz2f",
+      "name": "cz2f",
+      "label": "长征二号F",
+      "group": "01-rockets",
+      "explodeScale": 1.22,
+      "sep": true
+    },
+    {
+      "id": "rockets",
+      "variant": "cz7",
+      "name": "cz7",
+      "label": "长征七号",
+      "group": "01-rockets",
+      "explodeScale": 1.22,
+      "sep": true
+    },
+    {
+      "id": "rockets",
+      "variant": "cz5b",
+      "name": "cz5b",
+      "label": "长征五号B",
+      "group": "01-rockets",
+      "explodeScale": 1.22,
+      "sep": true
+    },
+    {
+      "id": "rockets",
+      "variant": "cz10",
+      "name": "cz10",
+      "label": "长征十号",
+      "group": "01-rockets",
+      "explodeScale": 1.22,
+      "sep": true
+    }
+  ],
   "errors": [],
-  "time": "2026-12-19T16:24:41.802Z"
+  "time": "2026-12-19T16:30:10.389Z"
 }
